@@ -1,0 +1,4 @@
+# New York City or remote
+new york
+\bnyc\b
+remote

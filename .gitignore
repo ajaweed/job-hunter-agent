@@ -1,0 +1,17 @@
+# Personal data
+profile.md
+locations.txt
+reports/
+seen_jobs.json
+*.xlsx
+
+# Secrets
+.env
+.env.*
+
+# Python / macOS
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
