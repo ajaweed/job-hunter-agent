@@ -48,3 +48,7 @@ Scoring uses the paid Claude API. One run of 309 postings cost about $1.85; each
 | `locations.example.txt` | Template for your private `locations.txt` |
 
 `profile.md`, `locations.txt`, `reports/` and `seen_jobs.json` are gitignored because they hold personal data.
+
+## License
+
+[MIT](LICENSE)
