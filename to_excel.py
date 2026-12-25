@@ -76,7 +76,7 @@ def sheet(wb, name, df, tab, master=False):
         t = ws.cell(r, 4); t.hyperlink = j["url"]; t.font = link
         u = ws.cell(r, 20); u.hyperlink = j["url"]; u.font = link
         ws.cell(r, 18, "Not applied" if master else f"=IFERROR(INDEX('All Jobs'!$R:$R,MATCH(T{r},'All Jobs'!$T:$T,0)),\"\")").font = body
-    n = len(df) + 1
+    n = max(len(df) + 1, 2)  # keep ranges valid when a sheet has no rows
     ws.freeze_panes = "E2"; ws.auto_filter.ref = f"A1:{L(len(COLS))}{n}"
     if not master: ws.cell(1, 18).value = "Status (set in All Jobs)"
     if master: dv = DataValidation(type="list", formula1='"Not applied,Interested,Applied,Interviewing,Offer,Rejected,Skip"', allow_blank=True)
